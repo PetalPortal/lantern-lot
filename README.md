@@ -1,4 +1,6 @@
-# Parking Lot + Dashboard
+# Lantern Lot
+
+*A calm parking lot for busy brains.*
 
 A tiny, calm household console. One Python file to run, no dependencies (standard library only), data kept in plain JSON files you own.
 
