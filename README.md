@@ -1,5 +1,7 @@
 # Lantern Lot
 
+![A brass lantern glowing on a desk beside a notebook of sticky notes, a tray of star stickers, and a mug of tea, at a pink and aqua snowy window](assets/lantern-lot-header.png)
+
 *A calm parking lot for busy brains.*
 
 A tiny, calm household console. One Python file to run, no dependencies (standard library only), data kept in plain JSON files you own.
